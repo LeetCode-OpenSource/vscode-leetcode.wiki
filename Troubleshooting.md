@@ -10,10 +10,13 @@ This means the extension is failed to start up. Mostly this is because the [requ
 
 ## :thinking: Cannot Sign in
 
-There are multiple factors causing the user not able to sign in the extension. Mostly the reason is that the user uses the wrong endpoint.
-> Note: The accounts of different LeetCode endpoints are not shared. 
+There are multiple factors causing the user not able to sign in the extension:
 
-Try to [switch to the correct endpoint](https://github.com/jdneo/vscode-leetcode#switch-endpoint) that you want to use.
+1. The user uses the wrong endpoint. Try to [switch to the correct endpoint](https://github.com/jdneo/vscode-leetcode#switch-endpoint) that you want to use.
+   > Note: The accounts of different LeetCode endpoints are not shared.
+
+2. If you are behind the proxy, please update the VS Code setting: `http.proxy`.
+   > You can trigger the command `Preferences: Open User Settings` to open the setting page.
 
 ## :thinking: Got `HTTP error [code=404]` When Submitting the Answer
 
