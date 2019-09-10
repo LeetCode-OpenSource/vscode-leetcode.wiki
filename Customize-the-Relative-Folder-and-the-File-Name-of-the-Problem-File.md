@@ -25,6 +25,10 @@ Basically, this setting has the following schema:
         "folder": "<relative folder path>",
         "filename": "<file name template>"
     },
+    "<language>": {
+        "folder": "<relative folder path>",
+        "filename": "<file name template>"
+    },
     ...
 }
 ```
